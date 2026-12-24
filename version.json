@@ -1,6 +1,6 @@
 {
-  "version": "V0.10",
-  "file": "FogLight_Setup_V0.10.exe",
-  "sha256": "b64b70536603d2d9deddb0cc62bc0940fa3312768b7315323746a4a891b044d5",
-  "notes": "Neu: Ausgabe ueber Sunlite-Interface (USB), zum Ausprobieren"
+  "version": "V0.11",
+  "file": "FogLight_Setup_V0.11.exe",
+  "sha256": "da613d36a9817fda833051de01e9b5af30292f9245657e3a146e56e965c2c3df",
+  "notes": "Neu: Sicherung und Lampen in FeldCloud (Portal-Update noetig), drei Fragen bei Fehlermeldungen"
 }
