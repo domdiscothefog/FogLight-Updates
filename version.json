@@ -1,6 +1,6 @@
 {
-  "version": "V0.6",
-  "file": "FogLight_Setup_V0.6.exe",
-  "sha256": "eb39fb380343eb5c7b33848a0a986e4bd4259d9474ee8de3802e9f3f8665e30d",
-  "notes": "Neues Logo und Anzeige, ob FogLight mit FeldCloud verbunden ist"
+  "version": "V0.7",
+  "file": "FogLight_Setup_V0.7.exe",
+  "sha256": "958eae3b32612e1f81b384a53dacfe7387b6882d49b31f0a1f8bb0bacb451325",
+  "notes": "Neues Logo, FeldCloud-Anzeige, Start maximiert, Vollbild-Knopf"
 }
