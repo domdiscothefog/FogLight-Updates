@@ -1,6 +1,6 @@
 {
-  "version": "V0.4",
-  "file": "FogLight_Setup_V0.4.exe",
-  "sha256": "2762feb77e3a29035343575ab33a8ff6cc0c3a72a8ff5989efcf9078cbc7808b",
-  "notes": "Feedback-Fenster beim Schließen (abschaltbar)"
+  "version": "V0.5",
+  "file": "FogLight_Setup_V0.5.exe",
+  "sha256": "516f29be929a8892eed8a89bfa3616928805399f2e22b85aca387d636aed0a42",
+  "notes": "FeldCloud-Anbindung (nur nach Zustimmung), Meine Angaben, Feedback und Absturzberichte"
 }
