@@ -1,6 +1,6 @@
 {
-  "version": "V0.8",
-  "file": "FogLight_Setup_V0.8.exe",
-  "sha256": "2392cb201b728e6746b06706f8e2bf6e98a2001595065161e72d7897fbeb8298",
-  "notes": "Trennen oder Antwort 401 verwirft den FeldCloud-Zugang; neu verbinden meldet neu an"
+  "version": "V0.9",
+  "file": "FogLight_Setup_V0.9.exe",
+  "sha256": "64456f256511d289ba10ba34ebf7c6b7d44585f86a375b275a39a7869947ecab",
+  "notes": "Neue Hilfe mit Fragen und Antworten und gefuehrten Assistenten"
 }
