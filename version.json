@@ -1,6 +1,6 @@
 {
-  "version": "V0.11",
-  "file": "FogLight_Setup_V0.11.exe",
-  "sha256": "da613d36a9817fda833051de01e9b5af30292f9245657e3a146e56e965c2c3df",
-  "notes": "Neu: Sicherung und Lampen in FeldCloud (Portal-Update noetig), drei Fragen bei Fehlermeldungen"
+  "version": "V0.12",
+  "file": "FogLight_Setup_V0.12.exe",
+  "sha256": "e5bdb72fd9ff0345cc7585547902864f7eedf363ed0a92af202826f9e33e1b64",
+  "notes": "Neu: Impressum und Kontakt, Lizenzangaben ergaenzt"
 }
