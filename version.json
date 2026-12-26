@@ -1,6 +1,6 @@
 {
-  "version": "V0.13",
-  "file": "FogLight_Setup_V0.13.exe",
-  "sha256": "7ff21018732a7e1a8230dc5b5e04d71af4dddd41ac5ab885a23460fa72f37750",
-  "notes": "Neu: Timeline zur Musik, Matrix-Effekte, Verfolger, DMX-Eingang ueber Art-Net"
+  "version": "V0.14",
+  "file": "FogLight_Setup_V0.14.exe",
+  "sha256": "881d83f9fde8c7e2f6b3728e3f4b9e194cf36b615a137c13a0a1fc3993fdfdd5",
+  "notes": "Einfach-Modus: wenige große Knöpfe, mit Einrichtungsassistent"
 }
