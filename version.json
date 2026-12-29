@@ -1,6 +1,6 @@
 {
-  "version": "V0.15",
-  "file": "FogLight_Setup_V0.15.exe",
-  "sha256": "dbc310625056ca642aab24ca96e7713135d62422aaaa292c03bb9523c088a992",
-  "notes": "Neu: Reiter „Show erzeugen“ – fertige Effekte auf Fadern für die gewählten Lampen"
+  "version": "V0.17",
+  "file": "FogLight_Setup_V0.17.exe",
+  "sha256": "60ba149446ea0eebf62923c2bc86c44e23750ac39a88002bee4d41863969f062",
+  "notes": "Neu: Oberfläche neu geordnet – Menü links, Einstellungen in Bereichen, Feedback-Knopf, Knöpfe in Gruppen"
 }
