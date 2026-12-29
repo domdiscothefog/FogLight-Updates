@@ -1,6 +1,6 @@
 {
-  "version": "V0.18",
-  "file": "FogLight_Setup_V0.18.exe",
-  "sha256": "4e9366d84806a51af4a5a9ae5f0ae514ff0f6374efece8412a45599fbc846105",
-  "notes": "Sicherheit und Robustheit: fremde Webseiten können FogLight nicht mehr beenden, Absturzursachen behoben, beschädigte Show wird aufgefangen, bessere Darstellung auf kleinen Bildschirmen."
+  "version": "V0.19",
+  "file": "FogLight_Setup_V0.19.exe",
+  "sha256": "21b1e7fc0f642783f816c2a3c1041155227179ada58297d97c4c1900a3188a29",
+  "notes": "Das Musikportal heißt in FogLight und in der Anleitung jetzt FogCloud (früher FogPortal)."
 }
