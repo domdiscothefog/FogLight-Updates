@@ -1,6 +1,6 @@
 {
-  "version": "V0.17",
-  "file": "FogLight_Setup_V0.17.exe",
-  "sha256": "60ba149446ea0eebf62923c2bc86c44e23750ac39a88002bee4d41863969f062",
-  "notes": "Neu: Oberfläche neu geordnet – Menü links, Einstellungen in Bereichen, Feedback-Knopf, Knöpfe in Gruppen"
+  "version": "V0.18",
+  "file": "FogLight_Setup_V0.18.exe",
+  "sha256": "4e9366d84806a51af4a5a9ae5f0ae514ff0f6374efece8412a45599fbc846105",
+  "notes": "Sicherheit und Robustheit: fremde Webseiten können FogLight nicht mehr beenden, Absturzursachen behoben, beschädigte Show wird aufgefangen, bessere Darstellung auf kleinen Bildschirmen."
 }
