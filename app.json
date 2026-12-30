@@ -1,6 +1,6 @@
 {
-  "version": "V0.3",
-  "file": "FogLight_App_Setup_V0.3.exe",
-  "sha256": "65c93581cd5559252c30427404afd375cf8b4c6fecffc382cab006b5acc7a0bb",
-  "notes": "Erstes Update der App: MIDI-Pult, Update-Suche, Szenen mit Schritten, Verfolger, Lampen-Editor."
+  "version": "V0.9",
+  "file": "FogLight_App_Setup_V0.9.exe",
+  "sha256": "41acd57941de0821c25e8d6aed000187e0565c54d70c1e2b6e37d5be7daf40ea",
+  "notes": "Neu: Einstellungen und Hilfe neu gestaltet, Sunlite-Shows übernehmen, Bewegungs-Editor, neue Aufteilung mit Master, zweiter Bildschirm, Touch, automatisches Speichern, Update-Erinnerung."
 }
