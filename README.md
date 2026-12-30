@@ -1,6 +1,8 @@
 # FogLight-Updates
 
-Hier liegen die fertigen Installer für Programm-Updates von **FogLight** (Lichtsteuerung für Windows) und die Datei `version.json`, die FogLight beim Start prüft.
+Hier liegen die fertigen Installer für Programm-Updates von **FogLight Browser** und der **FogLight App** (Lichtsteuerung für Windows) und die Datei `version.json`, die FogLight Browser beim Start prüft.
+
+## FogLight Browser
 
 - Neuestes Setup (gleichbleibender Link): `FogLight_Setup.exe`
 - Bedienungsanleitung: `FogLight_Anleitung.pdf`
