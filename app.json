@@ -1,6 +1,6 @@
 {
-  "version": "V0.9",
-  "file": "FogLight_App_Setup_V0.9.exe",
-  "sha256": "41acd57941de0821c25e8d6aed000187e0565c54d70c1e2b6e37d5be7daf40ea",
-  "notes": "Neu: Einstellungen und Hilfe neu gestaltet, Sunlite-Shows übernehmen, Bewegungs-Editor, neue Aufteilung mit Master, zweiter Bildschirm, Touch, automatisches Speichern, Update-Erinnerung."
+  "version": "V0.10",
+  "file": "FogLight_App_Setup_V0.10.exe",
+  "sha256": "d70fed8c43b7487fa850c6d7bb4defa426d4c164e1ec2c11ebb1e00543953694",
+  "notes": "Neu: Die FogLight App meldet sich getrennt vom FogLight Browser bei der FogCloud an. Die neue Installation einmal in der FogCloud freigeben."
 }
