@@ -1,6 +1,6 @@
 {
-  "version": "V0.10",
-  "file": "FogLight_App_Setup_V0.10.exe",
-  "sha256": "d70fed8c43b7487fa850c6d7bb4defa426d4c164e1ec2c11ebb1e00543953694",
-  "notes": "Neu: Die FogLight App meldet sich getrennt vom FogLight Browser bei der FogCloud an. Die neue Installation einmal in der FogCloud freigeben."
+  "version": "V0.11",
+  "file": "FogLight_App_Setup_V0.11.exe",
+  "sha256": "97b8cdd226870eb1cd02f82c8cd00f4ef5691713bf5463c7dcb541d0ce3ec01d",
+  "notes": "Neu: Show- und Szenenbibliothek in der FogCloud. Ganze Shows oder einzelne Szenen ablegen und auf andere Lampen übernehmen."
 }
