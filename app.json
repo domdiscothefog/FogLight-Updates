@@ -1,6 +1,6 @@
 {
-  "version": "V0.11",
-  "file": "FogLight_App_Setup_V0.11.exe",
-  "sha256": "97b8cdd226870eb1cd02f82c8cd00f4ef5691713bf5463c7dcb541d0ce3ec01d",
-  "notes": "Neu: Show- und Szenenbibliothek in der FogCloud. Ganze Shows oder einzelne Szenen ablegen und auf andere Lampen übernehmen."
+  "version": "V0.12",
+  "file": "FogLight_App_Setup_V0.12.exe",
+  "sha256": "3fb5eac2c716c0ce1d3677ea80e40ac79fa9fe4cf4ceb32c65e96177d91e4a1c",
+  "notes": "Neu: helle Darstellung für helle Räume. Umschalten mit dem Knopf Hell oben rechts. Graue Schrift in der dunklen Ansicht ist besser lesbar."
 }
